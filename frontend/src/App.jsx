@@ -1,20 +1,25 @@
+import "./css/App.css";
+import { Routes, Route } from "react-router-dom";
+
 import MovieCard from "./components/MovieCard";
-import "./App.css";
+import Home from "./pages/Home";
+import Favorites from "./pages/Favorites";
+import NavBar from "./components/NavBar";
+
 
 function App() {
-  const movieNumber = 1;
-
   return (
-    /*This is called a fragment that wraps a component. 
-  It's a placeholder for a parent element <>*/
-    <>
-      {movieNumber === 1 ? (
-        <MovieCard movie={{ title: "Tim's Film", release_date: "2024" }} />
-      ) : (
-        <MovieCard movie={{ title: "John's Film", release_date: "2021" }} />
-      )}
-    </>
+    <div>
+      <NavBar />
+      <main className="main-content">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/favorites" element={<Favorites />} />
+        </Routes>
+      </main>
+    </div>
   );
+  ``;
 }
 
 export default App;
