@@ -4,12 +4,7 @@ import "../css/Home.css"
 
 function Home() {
   const [searchQuery, setSearchQuery] = useState("");
-  const movies = [
-    { id: 1, title: "John Wick", release_date: 2020 },
-    { id: 2, title: "Inception", release_date: 2019 },
-    { id: 3, title: "Terminator", release_date: 2015 },
-    { id: 4, title: "The Matrix", release_date: 1998 },
-  ];
+  const movies = []
 
   const handleSearch = (e) => {
     e.preventDefault();
